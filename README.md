@@ -1,11 +1,5 @@
-# Translator who loves technology.
+# Localization specialist who loves technology. Vibe-coding to develop quality of translation into Turkish language.
 Using AI in translation doesn’t mean making language sound robotic. It means embracing the new era of translation and localization while keeping human expertise at the center. I’m exploring how AI and language technologies are reshaping the industry — and finding new ways to combine technology with human creativity, context, and linguistic judgment.
-
-- Interested in AI, translation technologies, and the future of localization.
-
-- Enjoy working with CAT tools and experimenting with different workflows to improve translation quality and efficiency.
-
-- I like learning about vibe-coding, GenAI translation, automation, and various tech tools.
 
 - I also designed and built my personal portfolio website using AI and vibe-coding : https://cagdaskoca.com.tr/
 
@@ -15,15 +9,6 @@ Using AI in translation doesn’t mean making language sound robotic. It means e
 * 🇪🇳 English (Full Professional Working Proficiency)
 * 🇩🇪 German (Professional Working Proficiency)
 
-## Areas of Interest
-
-* Editing & Proofreading (MTPE, QA)
-* GenAI in Translation
-* Technical & Legal Translation
-* Subtitling & Transcription
-* Web/App/Software Localization
-* Vibe-coding & Automation
-
 ## Tech Stack
 
 | Category | Tools |
@@ -31,7 +16,7 @@ Using AI in translation doesn’t mean making language sound robotic. It means e
 | CAT & Localization | MemoQ; MateCat; Smartcat; Crowdin; OmegaT; |
 | Subtitle & Media | Subtitle Edit, Aegisub |
 | Desktop Publishing | Adobe InDesign, Affinity Publisher |
-| Vibe-coding | VS Code; Antigravity; LM Studio |
+| Vibe-coding | VS Code; Antigravity; LM Studio; Opencode |
 
 ## 📩 Let's Contact!
 
