@@ -14,7 +14,7 @@ Using AI in translation doesn’t mean making language sound robotic. It means e
 | CAT & Localization | MemoQ; MateCat; Smartcat; Crowdin; OmegaT; |
 | Subtitle & Media | Subtitle Edit |
 | Desktop Publishing | Adobe InDesign, Affinity Publisher |
-| Vibe-coding | VS Code; Antigravity; LM Studio; Opencode |
+| Vibe-coding | VS Code; Antigravity; Opencode |
 
 ## 📩 Let's Contact!
 
