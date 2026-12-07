@@ -1,8 +1,6 @@
 # Localization specialist who loves technology. Vibe-coding to develop quality of translation into Turkish language of GenAI.
 Using AI in translation doesn’t mean making language sound robotic. It means embracing the new era of translation and localization while keeping human expertise at the center. I’m exploring how AI and language technologies are reshaping the industry — and finding new ways to combine technology with human creativity, context, and linguistic judgment.
 
-- I also designed and built my personal portfolio website: https://cagdaskoca.com.tr/
-
 ## Languages
 
 * 🇹🇷 Turkish (Native)
