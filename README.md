@@ -1,5 +1,5 @@
 # Localization specialist.
-Using AI in translation doesn’t mean making language sound robotic. It means embracing the new era of translation and localization while keeping human expertise at the center. I’m exploring how AI and language technologies are reshaping the industry — and finding new ways to combine technology with human creativity, context, and linguistic judgment. Vibe-coding to develop quality of translation into Turkish language of GenAI.
+Using AI in translation doesn’t mean making language sound robotic. It means embracing the new era of translation and localization while keeping human expertise at the center. I’m exploring how AI and language technologies are reshaping the industry — and finding new ways to combine technology with human creativity, context, and linguistic judgment. 
 
 ## Languages
 
@@ -14,7 +14,7 @@ Using AI in translation doesn’t mean making language sound robotic. It means e
 | CAT & Localization | MemoQ; MateCat; Smartcat; Crowdin; OmegaT; |
 | Subtitle & Media | Subtitle Edit |
 | Desktop Publishing | Adobe InDesign, Affinity Publisher |
-| Vibe-coding | VS Code; Antigravity; Opencode |
+| Coding | VS Code; Antigravity; Opencode |
 
 ## 📩 Let's Contact!
 
